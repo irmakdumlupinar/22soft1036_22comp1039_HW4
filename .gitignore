@@ -1,0 +1,10 @@
+*.class
+.DS_Store
+.idea/
+*.iml
+.settings/
+bin/
+out/
+target/
+
+
