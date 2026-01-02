@@ -1,1 +1,57 @@
+cat > hwk4/homework4.txt <<'EOF'
+STEP A
+git config --global user.name "Irmak Dumlupınar"
+git config --global user.email "irmakdumlupinar1@gmail.com"
+git config --global core.editor "nano"
+Output:
+user.name=Irmak Dumlupınar
+user.email=irmakdumlupinar1@gmail.com
 
+STEP B
+ls -la .git
+(Shown on terminal)
+
+STEP C
+[Department of Software Engineering - Işık University](https://www.isikun.edu.tr/)
+
+STEP D
+.gitignore content:
+EOF
+
+cat .gitignore >> hwk4/homework4.txt
+
+cat >> hwk4/homework4.txt <<'EOF'
+
+STEP F/J/M (log)
+EOF
+
+git log --oneline --decorate --graph -10 >> hwk4/homework4.txt
+
+cat >> hwk4/homework4.txt <<'EOF'
+
+DIFF main..feature-1
+EOF
+git diff main..feature-1 >> hwk4/homework4.txt
+
+cat >> hwk4/homework4.txt <<'EOF'
+
+DIFF main..feature-2
+EOF
+git diff main..feature-2 >> hwk4/homework4.txt
+
+cat >> hwk4/homework4.txt <<'EOF'
+
+DIFF main..feature-3
+EOF
+git diff main..feature-3 >> hwk4/homework4.txt
+STEP A
+
+git config --global user.name "Irmak Dumlupınar"
+git config --global user.email "irmakdumlupinar1@gmail.com"
+git config --global core.editor "nano"
+
+Output:
+user.name=Irmak Dumlupınar
+user.email=irmakdumlupinar1@gmail.com
+echo "===== STEP A: git config --global --list ====="
+git config --global --list
