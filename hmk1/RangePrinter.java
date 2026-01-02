@@ -11,7 +11,11 @@ public class RangePrinter {
         int end = Math.max(a, b);
 
         for (int i = start + 1; i < end; i++) {
+<<<<<<< HEAD
 if(i%2!=0)
+=======
+if(i%2==0)
+>>>>>>> feature-3
             System.out.println(i);
         }
 
